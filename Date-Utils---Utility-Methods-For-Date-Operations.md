@@ -10,7 +10,8 @@ Sample Date Formats:
 ### date.getDate();
 Returns the set date as string in the form of dd/mm/YYYY.
 
-Formats the date as required. Prototype - ### formatDate(outformat, date, informat);
+Formats the date as required. Prototype:
+### formatDate(outformat, date, informat);
 date.formatDate("dd/mm/YYYY") - Formats current date
 date.formatDate("dd/mm/YYYY", "Aug-01-2015", "MMM-dd-YYYY") - formats input date.
 
