@@ -5,7 +5,7 @@
 Creates the DateUtils object. var date = new DateUtils();
 
 Sample Date Formats:
-**date.getFormats(); { "year" : ["10", "2016"], "month" : ["08", "Aug", "August"], "day" : ["01", "1st", "Mon", "Monday"], "hours" : ["01", "13"], "minutes" : ["59"], "seconds" : ["59"], "milliSeconds" : ["999"], "meridiem" : ["pm"] };**
+### date.getFormats(); { "year" : ["10", "2016"], "month" : ["08", "Aug", "August"], "day" : ["01", "1st", "Mon", "Monday"], "hours" : ["01", "13"], "minutes" : ["59"], "seconds" : ["59"], "milliSeconds" : ["999"], "meridiem" : ["pm"] };
 
 **date.getDate();**
 Returns the set date as string in the form of dd/mm/YYYY.
