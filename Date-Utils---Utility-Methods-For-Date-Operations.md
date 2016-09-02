@@ -2,7 +2,8 @@
 
 # # In this DU.js you can find almost all possible utility methods for date operations.
 
-Creates the DateUtils object. var date = new DateUtils();
+Creates the DateUtils object. 
+## var date = new DateUtils();
 
 Sample Date Formats:
 ### date.getFormats(); { "year" : ["10", "2016"], "month" : ["08", "Aug", "August"], "day" : ["01", "1st", "Mon", "Monday"], "hours" : ["01", "13"], "minutes" : ["59"], "seconds" : ["59"], "milliSeconds" : ["999"], "meridiem" : ["pm"] };
